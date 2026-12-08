@@ -8,7 +8,7 @@ Format198x publishes the 198x family's standalone retro disk- and media-**format
 
 ## Layout
 
-- [`format198x/`](../format198x/) — the crate workspace; one independently-released crate per format.
+- [`format198x/`](format198x/) — the crate workspace; one independently-released crate per format.
 - `format198x.github.io/` — the public site.
 - `.github/` — this repo: org profile, community-health files, and the three shared foundation documents.
 
