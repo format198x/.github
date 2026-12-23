@@ -9,8 +9,8 @@ lockstep, and no dependencies beyond the standard library. They exist in their
 own right — any Rust tool or emulator can read an Amiga floppy image or a
 Spectrum tape without taking on a whole family of software to do it.
 
-A format arrives here by graduating from the project that first needed it, once
-something outside that project wants it too.
+A new format starts here once something needs it. One that began inside another
+project moves here once something outside that project wants it too.
 
 ## Repositories
 

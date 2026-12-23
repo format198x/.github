@@ -14,6 +14,6 @@ Format198x publishes the 198x family's standalone retro disk- and media-**format
 
 ## The rule that governs what lands here
 
-A format is not started here. It graduates from the project that first needed it, once something outside that project consumes it. Check that before adding a crate.
+A new format starts here, with its first consumer named in its decision record. A format whose code already sits in another project graduates here once something outside that project consumes it. Check which case applies before adding a crate.
 
 Crate names carry their org: `format198x-{manufacturer}-{system}-{format}`. See the 198x family's decision *Published crates carry their org as a prefix* (private; not part of this repository).
