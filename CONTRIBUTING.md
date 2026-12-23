@@ -8,8 +8,10 @@ org.
 
 ## What belongs here
 
-A crate lands here once a format has a consumer outside the project that first
-implemented it. Formats are not started here speculatively — they graduate.
+A new format starts here when something needs it: name that first consumer in
+its decision record. A format already implemented inside another project moves
+here once something outside that project uses it. Formats are not added
+speculatively.
 
 ## What a format crate owes its users
 
